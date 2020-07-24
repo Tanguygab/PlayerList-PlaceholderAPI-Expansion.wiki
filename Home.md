@@ -26,3 +26,5 @@ You can download the expansion on PlaceholderAPI's eCloud at https://api.extende
 - %playerlist_online,world,yes,2,buildingworld+spawnworld% - cj89898, funnycube
 - %playerlist_online,nearby,yes,list,20% - Tanguygab, cj89898, clip
 - %playerlist_online,nearby,no,list,20% - cj89898, clip
+
+**Note:** You can also use PlaceholderAPI placeholders in the different parts of the placeholder with {placeholder}. For example: `%playerlist_online,world,{player_is_op},list,{player_world}%`
