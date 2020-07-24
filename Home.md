@@ -21,7 +21,7 @@ You can download the expansion on PlaceholderAPI's eCloud at https://api.extende
 
 ## Examples:
 - %playerlist_all,normal,yes,list% - Tanguygab, cj89898, funnycube, clip, Frcsty, GabyTM, ItsMeGlare
-- %playerlist_all,normal,0,list% - Tanguygab
+- %playerlist_all,normal,yes,0% - Tanguygab
 - %playerlist_online,perm,yes,amount,staff.admin% - 3
 - %playerlist_online,world,yes,2,buildingworld+spawnworld% - cj89898, funnycube
 - %playerlist_online,nearby,yes,list,20% - Tanguygab, cj89898, clip
