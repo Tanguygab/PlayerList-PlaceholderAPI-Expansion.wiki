@@ -1,5 +1,5 @@
 # Download
-You can download the expansion on PlaceholderAPI's eCloud at https://api.extendedclip.com/expansion/playerlist/
+You can download the expansion on PlaceholderAPI's eCloud at https://api.extendedclip.com/expansions/playerlist/
 
 # Usage:
 
