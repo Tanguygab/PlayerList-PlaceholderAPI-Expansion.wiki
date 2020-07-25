@@ -3,6 +3,9 @@ You can download the expansion on PlaceholderAPI's eCloud at https://api.extende
 
 # Usage:
 
+## Placeholder Syntax
+- `%playerlist_<type>,<subtype>,<yes/no>,<output>,<subtype_value>%`
+
 ## Types:
 - all - Matches all players
 - online - Matches online players
