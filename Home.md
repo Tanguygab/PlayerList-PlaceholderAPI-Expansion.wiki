@@ -12,7 +12,7 @@ You can download the expansion on PlaceholderAPI's eCloud at https://api.extende
 - offline - Matches offline players
 
 ## Output Types:
-- list - Returns a list of players separated by `, `
+- list - Returns a list of players separated by `, ` . You can also change the separator with `list-<separator>`. Since , is used to separate the differents parts of the placeholder, use `\.` instead if you want to display a `,`.
 - amount - Returns amount of players matched
 - <integer> - Returns the player at the specified index
 
@@ -28,6 +28,6 @@ You can download the expansion on PlaceholderAPI's eCloud at https://api.extende
 - %playerlist_online,perm,yes,amount,staff.admin% - 3
 - %playerlist_online,world,yes,2,buildingworld+spawnworld% - cj89898, funnycube
 - %playerlist_online,nearby,yes,list,20% - Tanguygab, cj89898, clip
-- %playerlist_online,nearby,no,list,20% - cj89898, clip
+- %playerlist_online,nearby,no,list--,20% - cj89898-clip
 
 **Note:** You can also use PlaceholderAPI placeholders in the different parts of the placeholder with {placeholder} or [placeholder]. For example: `%playerlist_online,world,{player_is_op},[math_{vault_eco_balance}[precision:0]],{player_world}%`
