@@ -16,15 +16,16 @@ You can download the expansion on PlaceholderAPI's eCloud at https://api.extende
 - amount - Returns amount of players matched
 - <integer> - Returns the player at the specified index
 
-## Yes/No
- - yes - Will get the list of players counting you in it
- - no - Will get the list of players without counting you in it
 
 ## SubTypes:
 - normal - Matches all players - Doesn't require a <subtype_value>
 - perm - Matches all players that match the permission defined by <subtype_value> - Supports multiple separated by + Ex: perm1+perm2 (they only need one of them)
 - world - Matches all player in the world defined by <subtype_value> - Supports multiple separated by + (Ex: world1+world2)
 - nearby - Matches all players in a certain radius in blocks defined by <subtype_value>
+
+## Yes/No
+ - yes - Will get the list of players counting you in it
+ - no - Will get the list of players without counting you in it
 
 ## Examples:
 - %playerlist_all,normal,yes,list% - Tanguygab, cj89898, funnycube, clip, Frcsty, GabyTM, ItsMeGlare
