@@ -11,12 +11,6 @@ You can download the expansion on PlaceholderAPI's eCloud at https://api.extende
 - online - Matches online players
 - offline - Matches offline players
 
-## Output Types:
-- list - Returns a list of players separated by `, ` . You can also change the separator with `list-<separator>`. Since , is used to separate the differents parts of the placeholder, use `\.` instead if you want to display a `,`.
-- amount - Returns amount of players matched
-- <integer> - Returns the player at the specified index
-
-
 ## SubTypes:
 - normal - Matches all players - Doesn't require a <subtype_value>
 - perm - Matches all players that match the permission defined by <subtype_value> - Supports multiple separated by + Ex: perm1+perm2 (they only need one of them)
@@ -26,6 +20,11 @@ You can download the expansion on PlaceholderAPI's eCloud at https://api.extende
 ## Yes/No
  - yes - Will get the list of players counting you in it
  - no - Will get the list of players without counting you in it
+
+## Output Types:
+- list - Returns a list of players separated by `, ` . You can also change the separator with `list-<separator>`. Since , is used to separate the differents parts of the placeholder, use `\.` instead if you want to display a `,`.
+- amount - Returns amount of players matched
+- <integer> - Returns the player at the specified index
 
 ## Examples:
 - %playerlist_all,normal,yes,list% - Tanguygab, cj89898, funnycube, clip, Frcsty, GabyTM, ItsMeGlare
