@@ -43,7 +43,7 @@ Placeholders | Outputs
 %playerlist_online,world,yes,2,buildingworld+spawnworld% | cj89898, funnycube
 %playerlist_online,nearby,yes,list,20% | cj89898, clip, Tanguygab
 %playerlist_online,nearby,no,list--,20% | cj89898-clip
-%playerlist_all,whitelisted,yes,list% | \_NEZNAMY\_, andrei1058, Arasple, BlitzGamer_88, DrWurzeli, Magnus, Tanguygab, ajgeiss0702
+%playerlist_all,whitelisted,yes,list% | \_NEZNAMY\_, ajgeiss0702, andrei1058, Arasple, BlitzGamer_88, DrWurzeli, Magnus, Tanguygab
 %playerlist_offline,banned,yes,list,20% | Athermix, DebuffPvP, Raptor_130
 %playerlist_online,cansee,yes,list% | Frcsty, GabyTM
 %playerlist_online,cansee,yes,list% | cj89898, clip, funnycube, ItsMeGlare
