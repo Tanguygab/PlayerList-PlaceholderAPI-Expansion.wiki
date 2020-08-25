@@ -27,7 +27,7 @@ version | Matches all players with the version specified in the <subtype_value> 
 ## Yes/No
  - yes - Will get the list of players counting you in it
  - no - Will get the list of players without counting you in it
-**Note 1:** The `cansee` subtype will use `yes` to display players you can see, and `no` to display those you can't see
+**Note 1:** The `cansee` subtype will use `yes` to display players you can see, and `no` to display those you can't see  
 **Note 2:** The `placeholder` subtype completely ignores yes or no. I forgot to add it and am just lazy :D 
 
 ## Output Types:
