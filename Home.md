@@ -19,16 +19,15 @@ perm | Matches all players that match the permission defined by the <subtype_val
 world | Matches all players in the world defined by the <subtype_value> | Online | Supports multiple worlds separated by a `+` (Ex: `world1+world2`)
 nearby | Matches all players in a certain radius in blocks from you defined by the <subtype_value> | Online | 
 whitelisted | Matches all players in the whitelist. | Online, Offline, All | Doesn't require a <subtype_value>
-banned | Matches all players banned from the server | Online, Offline, All | Supports the Online and All list types but obviously won't show anything since banned players can't be connected x) Doesn't require a <subtype_value>
+banned | Matches all players banned from the server | Offline, All | The Online list type can be supported but is useless since you can't be banned and online, and the All list types will act the same way as the Offline type. Doesn't require a <subtype_value>
 cansee | Matches all players you can see | Online | This feature checks players which aren't hidden from you in game by other plugins such as vanish plugins. Doesn't require a <subtype_value> 
-placeholder | Matches all players with the same result from the placeholder defined in the <subtype_value> **without %%** as you | Online, Offline, All | The Placeholder subtype may not work with offline players depending on the placeholder! This is not an issue with this expansion but with the author of the placeholder's expansion who doesn't support offline players. I can't do anything about it
+placeholder | Matches all players which the placeholder defined in the <subtype_value> **without %%** returns the specified output | Online, Offline, All | You have to specify the placeholder without %%, ||, and then the output which supports {bracket_placeholders} parsed as the player seeing the placeholder. The Placeholder subtype may not work with offline players depending on the placeholder! This is not an issue with this expansion but with the author of the placeholder's expansion who doesn't support offline players. I can't do anything about it
 version | Matches all players with the version specified in the <subtype_value> | Online | To specify versions, you have to use the Version Numbers defined [here](https://wiki.vg/Protocol_version_numbers). Supports multiple versions seperated by a `+` and range of versions with `-` (both can be mixed!) Ex: `ver1-ver3+ver5`
 
 ## Yes/No
  - yes - Will get the list of players counting you in it
  - no - Will get the list of players without counting you in it
-**Note 1:** The `cansee` subtype will use `yes` to display players you can see, and `no` to display those you can't see  
-**Note 2:** The `placeholder` subtype completely ignores yes or no. I forgot to add it and am just lazy :D 
+**Note 1:** The `cansee` subtype will use `yes` to display players you can see, and `no` to display those you can't see
 
 ## Output Types:
 - list - Returns a list of players separated by `, ` . You can also change the separator with `list-<separator>`. Since , is used to separate the differents parts of the placeholder, use `\.` instead if you want to display a `,`.
@@ -49,7 +48,6 @@ Placeholders | Outputs
 %playerlist_online,cansee,yes,list% | Frcsty, GabyTM
 %playerlist_online,cansee,yes,list% | cj89898, clip, funnycube, ItsMeGlare
 %playerlist_online,version,yes,list,47% | drek_27, Julien_1800
-%playerlist_offline,placeholder,yes,list,player_is_op% | \_NEZNAMY\_, funnycube, Tanguygab
-
+%playerlist_all,placeholder,yes,list,player_is_op||yes% | \_NEZNAMY\_, funnycube, Tanguygab
 
 **Note:** You can also use PlaceholderAPI placeholders in the different parts of the placeholder with {placeholder} or [placeholder]. For example: `%playerlist_online,world,{player_is_op},[math_{vault_eco_balance}[precision:0]],{player_world}%`
