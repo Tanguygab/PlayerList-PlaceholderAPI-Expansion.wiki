@@ -51,3 +51,14 @@ Placeholders | Outputs
 %playerlist_all,placeholder,yes,list,player_is_op||yes% | \_NEZNAMY\_, funnycube, Tanguygab
 
 **Note:** You can also use PlaceholderAPI placeholders in the different parts of the placeholder with {placeholder} or [placeholder]. For example: `%playerlist_online,world,{player_is_op},[math_{vault_eco_balance}[precision:0]],{player_world}%`
+
+# Use in other plugins
+You can use the placeholders in other plugins to make for examples, list of players, in menus! 
+
+### ListPlayers GUI - TrMenu
+
+That's one of the things I did with the TrMenu plugin, I created a ListPlayers GUI menu which supports multiple pages and which you can use to show 3 lists at the same time! You can edit them in the menu file even though it's kinda hard to read x)
+Here's [an image](https://cdn.discordapp.com/attachments/708301992656633856/747853149737320550/2020-08-25_18.18.57.png) of the menu, you can join [TrMenu's Discord](https://discord.gg/8CWa6KF) and head over to the #share channel where I usually update the menu
+
+### More
+If you have more examples of what you can do with my expansion in other plugins, let me know and I can link it here!
