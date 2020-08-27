@@ -26,13 +26,13 @@ version | Matches all players with the version specified in the <subtype_value> 
 
 ## Yes/No
  - yes - Will get the list of players counting you in it
- - no - Will get the list of players without counting you in it
-**Note 1:** The `cansee` subtype will use `yes` to display players you can see, and `no` to display those you can't see
+ - no - Will get the list of players without counting you in it  
+**Note:** The `cansee` subtype will use `yes` to display players you can see, and `no` to display those you can't see
 
 ## Output Types:
 - list - Returns a list of players separated by `, ` . You can also change the separator with `list-<separator>`. Since , is used to separate the differents parts of the placeholder, use `\.` instead if you want to display a `,`.
 - amount - Returns amount of players matched
-- <integer> - Returns the player at the specified index
+- `<integer>` - Returns the player at the specified index
 
 ## Examples:
 Placeholders | Outputs
