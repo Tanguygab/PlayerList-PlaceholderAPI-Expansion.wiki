@@ -50,7 +50,7 @@ Placeholders | Outputs
 %playerlist_online,version,yes,list,47% | drek_27, Julien_1800
 %playerlist_all,placeholder,yes,list,player_is_op||yes% | \_NEZNAMY\_, funnycube, Tanguygab
 
-**Note:** You can also use PlaceholderAPI placeholders in the different parts of the placeholder with {placeholder} or [placeholder]. For example: `%playerlist_online,world,{player_is_op},[math_{vault_eco_balance}[precision:0]],{player_world}%`
+**Note:** You can also use PlaceholderAPI placeholders in the last 2 parts of the placeholder with {placeholder} or [placeholder]. For example: `%playerlist_online,world,yes,[math_{vault_eco_balance}[precision:0]],{player_world}%`
 
 # Use in other plugins
 You can use the placeholders in other plugins to make for examples, list of players, in menus! 
