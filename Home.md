@@ -23,6 +23,7 @@ banned | Matches all players banned from the server | Offline, All | The Online 
 cansee | Matches all players you can see | Online | This feature checks players which aren't hidden from you in game by other plugins such as vanish plugins. Doesn't require a <subtype_value> 
 placeholder | Matches all players which the placeholder defined in the <subtype_value> **without %%** returns the specified output | Online, Offline, All | You have to specify the placeholder without %%, ||, and then the output which supports {bracket_placeholders} parsed as the player seeing the placeholder. The Placeholder subtype may not work with offline players depending on the placeholder! This is not an issue with this expansion but with the author of the placeholder's expansion who doesn't support offline players. I can't do anything about it
 version | Matches all players with the version specified in the <subtype_value> | Online | To specify versions, you have to use the Version Numbers defined [here](https://wiki.vg/Protocol_version_numbers). Supports multiple versions seperated by a `+` and range of versions with `-` (both can be mixed!) Ex: `ver1-ver3+ver5`
+gamemode | Online | List of online players in the specified gamemode
 
 ## Yes/No
  - yes - Will get the list of players counting you in it
