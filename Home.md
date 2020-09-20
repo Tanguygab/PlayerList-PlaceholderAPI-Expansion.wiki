@@ -49,7 +49,7 @@ Placeholders | Outputs
 %playerlist_online,cansee,yes,list% | Frcsty, GabyTM
 %playerlist_online,cansee,yes,list% | cj89898, clip, funnycube, ItsMeGlare
 %playerlist_online,version,yes,list,47% | drek_27, Julien_1800
-%playerlist_all,placeholder,yes,list,player_is_op||yes% | \_NEZNAMY\_, funnycube, Tanguygab
+%playerlist_all,placeholder,yes,list,player_is_op\|\|yes% | \_NEZNAMY\_, funnycube, Tanguygab
 
 **Note:** You can also use PlaceholderAPI placeholders in the last 2 parts of the placeholder with {placeholder} or [placeholder]. For example: `%playerlist_online,world,yes,[math_{vault_eco_balance}[precision:0]],{player_world}%`
 
