@@ -24,7 +24,7 @@ You can download the expansion on PlaceholderAPI's eCloud at https://api.extende
         - PERMISSION:group.staff
         # Can you see the player? (usually managed by vanish plugins)
         - CANSEE
-```
+   ```
 - `%playerlist_<name>_<list|amount|#>%`
 
 ## Types:
