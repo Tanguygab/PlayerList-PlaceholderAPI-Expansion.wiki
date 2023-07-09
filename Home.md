@@ -35,8 +35,8 @@ You can download the expansion on PlaceholderAPI's eCloud at https://api.extende
 ## Filters:
 Filters | Description | Valid Lists | Note
 -|-|-|-
-`PERMISSION:<permission>` | Matches all players that have the defined permission | ONLINE | Supports multiple permissions separated by `\|\|` (Ex: `perm1||perm2`)
-`WORLD:<world>` | Matches all players in the specified world | ONLINE | Supports multiple worlds separated by `\|\|` (Ex: `world1||world2`)
+`PERMISSION:<permission>` | Matches all players that have the defined permission | ONLINE | Supports multiple permissions separated by `\|\|` (Ex: `perm1\|\|perm2`)
+`WORLD:<world>` | Matches all players in the specified world | ONLINE | Supports multiple worlds separated by `\|\|` (Ex: `world1\|\|world2`)
 `NEARBY:<distance>` | Matches all players in the defined radius in blocks | Online
 `WHITELISTED` | Matches all players in the whitelist. | ONLINE, OFFLINE, ALL
 `BANNED` | Matches all players banned from the server | OFFLINE | ONLINE and ALL type work but for obvious reason don't exactly matter
