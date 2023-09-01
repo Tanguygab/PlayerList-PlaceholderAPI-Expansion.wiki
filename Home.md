@@ -3,13 +3,13 @@ You can download the expansion on PlaceholderAPI's eCloud at https://api.extende
 
 # Usage:
 
-## Config and Placeholder Syntaxes
+## Config examples and Placeholder Syntaxes
 - ```yml
   playerlist:
     # Text shown when the index is out of range
     offline-text: "Offline"
     # Separator for filters such as PERMISSION, WORLD and PLACEHOLDER
-    argument-separator: '||'
+    argument-separator: ','
 
     # Here's where you defined all your lists
     lists:
@@ -24,6 +24,24 @@ You can download the expansion on PlaceholderAPI's eCloud at https://api.extende
         - PERMISSION:group.staff
         # Can you see the player? (usually managed by vanish plugins)
         - CANSEE
+      all:
+        # We want all players that ever joined the server
+        type: ALL
+        included: true
+        sorting-types:
+          # Sorting players that are online first
+          - PLACEHOLDER:%player_online%:yes,no
+      custom:
+        # CUSTOM type supports
+        type: ONLINE
+        # Your custom list of elements (supports placeholders)
+        input: "4, 2, 9, 5"
+        # Character(s) that separates each element in the input
+        separator: ", "
+        # Filters are supported if the input contains player names.
+        sorting-types:
+          # Sorting elements starting with the lowest number (in this case: 2, 4, 5, 9)
+          - LOW_TO_HIGH
    ```
 - `%playerlist_<name>_<list|amount|#>%`
 
@@ -35,33 +53,30 @@ You can download the expansion on PlaceholderAPI's eCloud at https://api.extende
 ## Filters:
 Filters | Description | Valid Lists | Note
 -|-|-|-
-`PERMISSION:<permission>` | Matches all players that have the defined permission | ONLINE | Supports multiple permissions separated by `\|\|` (Ex: `perm1\|\|perm2`)
-`WORLD:<world>` | Matches all players in the specified world | ONLINE | Supports multiple worlds separated by `\|\|` (Ex: `world1\|\|world2`)
+`PERMISSION:<permission>` | Matches all players that have the defined permission | ONLINE | Supports multiple permissions separated by `,` (Ex: `perm1,perm2`)
+`WORLD:<world>` | Matches all players in the specified world | ONLINE | Supports multiple worlds separated by `,` (Ex: `world1,world2`)
 `NEARBY:<distance>` | Matches all players in the defined radius in blocks | Online
 `WHITELISTED` | Matches all players in the whitelist. | ONLINE, OFFLINE, ALL
 `BANNED` | Matches all players banned from the server | OFFLINE | ONLINE and ALL type work but for obvious reason don't exactly matter
 `CANSEE` | Matches all players you can see | ONLINE | This feature checks players which aren't hidden from you in game by other plugins such as vanish plugins.
-`PLACEHOLDER:<text1>\|\|<text2>` | Matches all players which the placeholder defined in `text1` returns the specified output | ONLINE, OFFLINE, ALL | Not all placeholders support offline players, this is not an issue with this expansion but with the author of the placeholder's expansion. I can't do anything about that.
+`PLACEHOLDER:<text1>,<text2>` | Matches all players which the placeholder defined in `text1` returns the specified output | ONLINE, OFFLINE, ALL | Not all placeholders support offline players, this is not an issue with this expansion but with the author of the placeholder's expansion. I can't do anything about that.
 `VERSION:<protocolVersion>` | Matches all players with the version specified | Online | To specify versions, you have to use the Version Numbers defined [here](https://wiki.vg/Protocol_version_numbers). Supports multiple versions separated by a `+` and range of versions with `-` (both can be mixed!) Ex: `ver1-ver3+ver5`. Requires [ViaVersion](https://www.spigotmc.org/resources/viaversion.19254/).
 `GAMEMODE:<gamemode>` | ONLINE | List of online players in the specified gamemode
+
+
+## Sorting Types:
+Types | Description
+-|-
+`A_TO_Z:<placeholder>` | Sorts alphabetically
+`Z_TO_A:<placeholder>` | Sorts reverse alphabetically
+`LOW_TO_HIGH:<placeholder>` | Sorts numerically
+`HIGH_TO_LOW:<placeholder>` | Sorts reverse numerically
+`PLACEHOLDER:<placeholder>:<output1>,<output2>,...` | Sorts by the placeholder's output in the defined order
+
+
+**Note:** Aside from the PLACEHOLDER sorting type, when no placeholder is provided, the name of the player/element of the custom list will be used instead.
 
 ## Output Types:
 - `list` - Returns a list of players separated by `, `
 - `amount` - Returns amount of players matched
 - `<integer>` - Returns the player at the specified index
-
-## Examples:
-```yml
-    lists:
-      # List of all online staff members
-      staff:
-        type: ONLINE
-        included: true
-        filters:
-        - PERMISSION:group.staff
-        - CANSEE
-      # List of all players that ever joined the server, excluding you
-      all:
-        type: ALL
-        included: false
-```
