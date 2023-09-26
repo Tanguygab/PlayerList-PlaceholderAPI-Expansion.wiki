@@ -32,8 +32,7 @@ You can download the expansion on PlaceholderAPI's eCloud at https://api.extende
           # Sorting players that are online first
           - PLACEHOLDER:%player_online%:yes,no
       custom:
-        # CUSTOM type supports
-        type: ONLINE
+        type: CUSTOM
         # Your custom list of elements (supports placeholders)
         input: "4, 2, 9, 5"
         # Character(s) that separates each element in the input
