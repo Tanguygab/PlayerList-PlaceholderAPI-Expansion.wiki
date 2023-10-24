@@ -43,6 +43,7 @@ You can download the expansion on PlaceholderAPI's eCloud at https://api.extende
           - LOW_TO_HIGH
    ```
 - `%playerlist_<name>_<list|amount|#>%`
+(see [Output Types](#output-types)
 
 ## Types:
 - `ALL` - Matches all players
@@ -78,4 +79,4 @@ Types | Description
 ## Output Types:
 - `list` - Returns a list of players separated by `, `
 - `amount` - Returns amount of players matched
-- `<integer>` - Returns the player at the specified index
+- `<number>` - Returns the player at the specified index, starts from 0.
