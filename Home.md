@@ -59,7 +59,7 @@ Filters | Description | Valid Lists | Note
 `WHITELISTED` | Matches all players in the whitelist. | ONLINE, OFFLINE, ALL
 `BANNED` | Matches all players banned from the server | OFFLINE | ONLINE and ALL type work but for obvious reason don't exactly matter
 `CANSEE` | Matches all players you can see | ONLINE | This feature checks players which aren't hidden from you in game by other plugins such as vanish plugins.
-`PLACEHOLDER:<input>,<output>` | Matches all players which the placeholder defined in `text1` returns the specified output | ONLINE, OFFLINE, ALL | Not all placeholders support offline players, this is not an issue with this expansion but with the author of the placeholder's expansion. I can't do anything about that.
+`PLACEHOLDER:<input1>=<output1>,<input2>=<output2>,...` | Matches all players which the placeholder defined in the input returns the specified output (only 1 condition must be met by the player) | ONLINE, OFFLINE, ALL | Not all placeholders support offline players, this is not an issue with this expansion but with the author of the placeholder's expansion. I can't do anything about that.
 `VERSION:<protocolVersion>` | Matches all players with the version specified | Online | To specify versions, you have to use the Version Numbers defined [here](https://wiki.vg/Protocol_version_numbers). Supports multiple versions separated by a `+` and range of versions with `-` (both can be mixed!) Ex: `ver1-ver3+ver5`. Requires [ViaVersion](https://www.spigotmc.org/resources/viaversion.19254/).
 `GAMEMODE:<gamemode>` | ONLINE | List of online players in the specified gamemode
 
