@@ -80,3 +80,17 @@ Types | Description
 - `list` - Returns a list of players separated by `, `
 - `amount` - Returns amount of players matched
 - `<number>` - Returns the player at the specified index, starts from 0.
+
+# Examples:
+## List of players in group
+If you're using LuckPerms (which most people do and should), you can easily check if a player has a group by checking the group.<groupName> permission.
+```yml
+      my_awesome_group_list:
+        type: ONLINE
+        included: true
+        filters:
+        - PERMISSION:group.<groupName>
+        - CANSEE
+```
+Do note that players with OP or the `*` permission will always be included, as well as people that have multiple groups.  
+If you instead want the player's primary group or just not include OP/`*` permission, or you're using another plugin aside from LuckPerms, use the PLACEHOLDER filter and check if %vault_group% is equal to your group (e.g. replace the `PERMISSION:group.<groupName>` line by `PLACEHOLDER:%vault_group%=<groupName>`)
