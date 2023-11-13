@@ -4,6 +4,7 @@ You can download the expansion on PlaceholderAPI's eCloud at https://api.extende
 # Usage:
 
 ## Config examples and Placeholder Syntaxes
+Head over to PlaceholderAPI's config file and search for the `playerlist` section
 - ```yml
   playerlist:
     # Text shown when the index is out of range
