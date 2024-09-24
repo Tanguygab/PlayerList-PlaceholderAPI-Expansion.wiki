@@ -99,3 +99,16 @@ Head over to your PlaceholderAPI config.yml file and find the `playerlist` secti
 Now you can use `%playerlist_my_awesome_group_list_amount%` to get the amount of players that have your group! (don't forget to replace `<groupName>` by your actual group without the `<>`, you can also change `my_awesome_group_list` to whatever you want)  
 **Note:** Players with OP or the `*` permission will always be included, as well as people that have multiple groups.  
 If you instead want the player's primary group or just not include OP/`*` permission, or you're using another plugin aside from LuckPerms, use the PLACEHOLDER filter and check if %vault_group% is equal to your group (e.g. replace the `PERMISSION:group.<groupName>` line by `PLACEHOLDER:%vault_group%=<groupName>`)
+
+## List of players in a WorldGuard region
+This requires the [WorldGuard expansion](https://api.extendedclip.com/expansions/worldguard/) to be installed
+```yml
+  playerlist:
+    lists:
+      spawn:
+        type: ONLINE
+        included: true
+        filters:
+        - PLACEHOLDER:%worldguard_region_name%=spawn
+        - CANSEE
+```
