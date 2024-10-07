@@ -112,3 +112,42 @@ This requires the [WorldGuard expansion](https://api.extendedclip.com/expansions
         - PLACEHOLDER:%worldguard_region_name%=spawn
         - CANSEE
 ```
+
+## Group of staff members, VIPs and players
+```yml
+  playerlist:
+    groups:
+      tablist: # name of the group
+        gap: 1 # slots gap between each list
+        lists:
+          staff:
+            title: "Staff Members (%amount%)"
+            max: 10 # will display a max of 10
+            remaining: "... and %remaining% more"
+          vips:
+            title: "VIPs (%amount%)"
+            max: 0 # 0 = no max, redundant
+          players:
+            title: "Members (%amount%)"
+    lists:
+      staff:
+        type: ONLINE
+        included: true
+        filters:
+          - PERMISSION:group.staff
+          - CANSEE
+      vips:
+        type: ONLINE
+        included: true
+        filters:
+          - "!PERMISSION:group.staff" # We don't count staff members who may also have the VIP group
+          - PERMISSION:group.vip
+          - CANSEE
+      players:
+        type: ONLINE
+        included: true
+        filters:
+          - "!PERMISSION:group.staff" # Same thing, but for both staff members & VIPs
+          - "!PERMISSION:group.vip"
+          - CANSEE
+```
