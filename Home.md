@@ -114,6 +114,7 @@ This requires the [WorldGuard expansion](https://api.extendedclip.com/expansions
 ```
 
 ## Group of staff members, VIPs and players
+
 ```yml
   playerlist:
     groups:
@@ -151,3 +152,4 @@ This requires the [WorldGuard expansion](https://api.extendedclip.com/expansions
           - "!PERMISSION:group.vip"
           - CANSEE
 ```
+You can then either use `%playerlist_group_tablist_amount%` to get the combined amount of players of all the lists within the group, or `%playerlist_group_tablist_<index>%` to get a player/list title at a specific index. Can be used with TAB's layout feature for dynamic playerlists sizes! 
