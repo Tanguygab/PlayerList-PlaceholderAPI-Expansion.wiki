@@ -42,9 +42,20 @@ Head over to PlaceholderAPI's config file and search for the `playerlist` sectio
         sorting-types:
           # Sorting elements starting with the lowest number (in this case: 2, 4, 5, 9)
           - LOW_TO_HIGH
+
+    groups:
+      myGroup: # name of the group
+        gap: 2 # slots gap between each list
+        lists:
+          staff: # list name
+            title: "Staff Members (%amount%)"
+            max: 10 # will display a max of 10
+            remaining: "... and %remaining% more"
+          all:
+            title: "All Players (%amount%)"
    ```
 - `%playerlist_<name>_<list|amount|#>%`
-(see [Output Types](#output-types)
+(see [Output Types](#output-types))
 
 ## Types:
 - `ALL` - Matches all players
@@ -81,6 +92,10 @@ Types | Description
 - `list` - Returns a list of players separated by `, `
 - `amount` - Returns amount of players matched
 - `<number>` - Returns the player at the specified index, starts from 0.
+
+## Groups
+Groups can have both a list of, well, player lists, and gaps (amount of empty slots separating each list)
+When adding a player list to a group, you can specify its title (text that will be shown before listing the players), a max amount of players to display, as well as a text with the amount of remaining players in case you defined a max amount.
 
 # Examples:
 ## List of players in group
