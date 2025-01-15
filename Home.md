@@ -167,4 +167,92 @@ This requires the [WorldGuard expansion](https://api.extendedclip.com/expansions
           - "!PERMISSION:group.vip"
           - CANSEE
 ```
-You can then either use `%playerlist_group_tablist_amount%` to get the combined amount of players of all the lists within the group, or `%playerlist_group_tablist_<index>%` to get a player/list title at a specific index. Can be used with TAB's layout feature for dynamic playerlists sizes! 
+You can then either use `%playerlist_group_tablist_amount%` to get the combined amount of players of all the lists within the group, or `%playerlist_group_tablist_<index>%` to get a player/list title at a specific index. Can be used with TAB's layout feature for dynamic playerlists sizes!   
+
+<details>
+  <summary>If you want it in TAB's layouts: (it's pretty long lol)</summary> 
+
+```yml
+      fixed-slots:
+        - 1|%playerlist_group_tablist_0%
+        - 2|%playerlist_group_tablist_1%
+        - 3|%playerlist_group_tablist_2%
+        - 4|%playerlist_group_tablist_3%
+        - 5|%playerlist_group_tablist_4%
+        - 6|%playerlist_group_tablist_5%
+        - 7|%playerlist_group_tablist_6%
+        - 8|%playerlist_group_tablist_7%
+        - 9|%playerlist_group_tablist_8%
+        - 10|%playerlist_group_tablist_9%
+        - 11|%playerlist_group_tablist_10%
+        - 12|%playerlist_group_tablist_11%
+        - 13|%playerlist_group_tablist_12%
+        - 14|%playerlist_group_tablist_13%
+        - 15|%playerlist_group_tablist_14%
+        - 16|%playerlist_group_tablist_15%
+        - 17|%playerlist_group_tablist_16%
+        - 18|%playerlist_group_tablist_17%
+        - 19|%playerlist_group_tablist_18%
+        - 20|%playerlist_group_tablist_19%
+        - 21|%playerlist_group_tablist_20%
+        - 22|%playerlist_group_tablist_21%
+        - 23|%playerlist_group_tablist_22%
+        - 24|%playerlist_group_tablist_23%
+        - 25|%playerlist_group_tablist_24%
+        - 26|%playerlist_group_tablist_25%
+        - 27|%playerlist_group_tablist_26%
+        - 28|%playerlist_group_tablist_27%
+        - 29|%playerlist_group_tablist_28%
+        - 30|%playerlist_group_tablist_29%
+        - 31|%playerlist_group_tablist_30%
+        - 32|%playerlist_group_tablist_31%
+        - 33|%playerlist_group_tablist_32%
+        - 34|%playerlist_group_tablist_33%
+        - 35|%playerlist_group_tablist_34%
+        - 36|%playerlist_group_tablist_35%
+        - 37|%playerlist_group_tablist_36%
+        - 38|%playerlist_group_tablist_37%
+        - 39|%playerlist_group_tablist_38%
+        - 40|%playerlist_group_tablist_39%
+        - 41|%playerlist_group_tablist_40%
+        - 42|%playerlist_group_tablist_41%
+        - 43|%playerlist_group_tablist_42%
+        - 44|%playerlist_group_tablist_43%
+        - 45|%playerlist_group_tablist_44%
+        - 46|%playerlist_group_tablist_45%
+        - 47|%playerlist_group_tablist_46%
+        - 48|%playerlist_group_tablist_47%
+        - 49|%playerlist_group_tablist_48%
+        - 50|%playerlist_group_tablist_49%
+        - 51|%playerlist_group_tablist_50%
+        - 52|%playerlist_group_tablist_51%
+        - 53|%playerlist_group_tablist_52%
+        - 54|%playerlist_group_tablist_53%
+        - 55|%playerlist_group_tablist_54%
+        - 56|%playerlist_group_tablist_55%
+        - 57|%playerlist_group_tablist_56%
+        - 58|%playerlist_group_tablist_57%
+        - 59|%playerlist_group_tablist_58%
+        - 60|%playerlist_group_tablist_59%
+        - 61|%playerlist_group_tablist_60%
+        - 62|%playerlist_group_tablist_61%
+        - 63|%playerlist_group_tablist_62%
+        - 64|%playerlist_group_tablist_63%
+        - 65|%playerlist_group_tablist_64%
+        - 66|%playerlist_group_tablist_65%
+        - 67|%playerlist_group_tablist_66%
+        - 68|%playerlist_group_tablist_67%
+        - 69|%playerlist_group_tablist_68%
+        - 70|%playerlist_group_tablist_69%
+        - 71|%playerlist_group_tablist_70%
+        - 72|%playerlist_group_tablist_71%
+        - 73|%playerlist_group_tablist_72%
+        - 74|%playerlist_group_tablist_73%
+        - 75|%playerlist_group_tablist_74%
+        - 76|%playerlist_group_tablist_75%
+        - 77|%playerlist_group_tablist_76%
+        - 78|%playerlist_group_tablist_77%
+        - 79|%playerlist_group_tablist_78%
+        - 80|%playerlist_group_tablist_79%
+```
+</details>
